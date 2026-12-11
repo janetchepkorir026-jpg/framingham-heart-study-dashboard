@@ -99,7 +99,7 @@ def make_outcome_summary(frame: pd.DataFrame, outcome_cols: list[str]) -> pd.Dat
 # -----------------------------------------------------------------------------
 # Header and data source
 # -----------------------------------------------------------------------------
-st.markdown('<p class="main-title">❤️ Framingham Heart Study Dashboard</p>', unsafe_allow_html=True)
+st.markdown('<p class="main-title">Framingham Heart Study Dashboard</p>', unsafe_allow_html=True)
 st.markdown(
     '<p class="sub-title">Interactive exploratory analysis of participant characteristics, '
     'cardiovascular outcomes and repeated examinations.</p>',
